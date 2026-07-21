@@ -42,7 +42,8 @@ export class NestAIBot extends TeamsActivityHandler {
             // 2. Check if the bot was explicitly addressed (has text after removing mentions, or is 1:1 chat)
             if (text) {
                 // Add a secret command to manually trigger the Standup Card for testing
-                if (text.toLowerCase() === 'standup' || text.toLowerCase() === 'card') {
+                const lowerText = text.toLowerCase();
+                if (lowerText.includes('standup') || lowerText.includes('card')) {
                     await context.sendActivity({ attachments: [StandupService.getStandupCard()] });
                     await next();
                     return;
