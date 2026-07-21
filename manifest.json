@@ -1,0 +1,58 @@
+{
+    "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.16",
+    "version": "1.0.0",
+    "id": "e869f8e0-9b56-48f2-9361-7632dd457182",
+    "packageName": "com.techxle.tasks",
+    "developer": {
+        "name": "Techxle",
+        "websiteUrl": "https://www.techxle.com",
+        "privacyUrl": "https://www.techxle.com/privacy",
+        "termsOfUseUrl": "https://www.techxle.com/terms"
+    },
+    "icons": {
+        "color": "color.png",
+        "outline": "outline.png"
+    },
+    "name": {
+        "short": "Tasks",
+        "full": "Tasks 1:1 Bot"
+    },
+    "description": {
+        "short": "Tasks handles your daily updates.",
+        "full": "Tasks privately captures your daily standups and sends you a personal summary."
+    },
+    "accentColor": "#FFFFFF",
+    "bots": [
+        {
+            "botId": "e869f8e0-9b56-48f2-9361-7632dd457182",
+            "scopes": [
+                "groupchat",
+                "personal"
+            ],
+            "isNotificationOnly": false,
+            "supportsFiles": false
+        }
+    ],
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "webApplicationInfo": {
+        "id": "e869f8e0-9b56-48f2-9361-7632dd457182",
+        "resource": "api://ccab-125-21-31-75.ngrok-free.app/e869f8e0-9b56-48f2-9361-7632dd457182"
+    },
+    "authorization": {
+        "permissions": {
+            "resourceSpecific": [
+                {
+                    "type": "Application",
+                    "name": "ChannelMessage.Read.Group"
+                }
+            ]
+        }
+    },
+    "validDomains": [
+        "ccab-125-21-31-75.ngrok-free.app"
+    ]
+}

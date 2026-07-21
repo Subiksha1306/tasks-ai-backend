@@ -1,0 +1,358 @@
+[
+  {
+    "UserEmail": "User",
+    "Question": "hello",
+    "RetrievedDocumentIds": [
+      "42ebbbc0-75e2-11f1-a14a-13843c76b6fb"
+    ],
+    "Timestamp": "2026-07-02T06:50:10.355Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha Mohanasundaram",
+    "Question": "what day is our meeting?",
+    "RetrievedDocumentIds": [
+      "1782984073191"
+    ],
+    "Timestamp": "2026-07-02T09:21:18.180Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha Mohanasundaram",
+    "Question": "what day is our meeting?",
+    "RetrievedDocumentIds": [
+      "1782984073191",
+      "1782984073191"
+    ],
+    "Timestamp": "2026-07-02T09:21:20.797Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "when is our meeting?",
+    "RetrievedDocumentIds": [
+      "1782985367585"
+    ],
+    "Timestamp": "2026-07-02T09:42:52.887Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "what day is our meeting?",
+    "RetrievedDocumentIds": [
+      "1782985367585",
+      "1782985586825"
+    ],
+    "Timestamp": "2026-07-02T09:46:30.085Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "What did the team discuss on June 23th?",
+    "RetrievedDocumentIds": [],
+    "Timestamp": "2026-07-02T10:10:16.311Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "what day is our meeting?",
+    "RetrievedDocumentIds": [
+      "1782987004357",
+      "1782987074368"
+    ],
+    "Timestamp": "2026-07-02T10:11:18.559Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "Let's schedule the meeting for Saturday",
+    "RetrievedDocumentIds": [
+      "1782987004357",
+      "1782987074368",
+      "1782988242525"
+    ],
+    "Timestamp": "2026-07-02T10:30:47.873Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "lets schedule the meeting for tuesday",
+    "RetrievedDocumentIds": [
+      "1783326375293"
+    ],
+    "Timestamp": "2026-07-06T08:26:31.353Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "when is the meeting?",
+    "RetrievedDocumentIds": [
+      "1783326375293",
+      "1783326397223"
+    ],
+    "Timestamp": "2026-07-06T08:26:43.276Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "what did Surya Prabhakar Ganapathy Kannan just send?",
+    "RetrievedDocumentIds": [
+      "z89o8e",
+      "r54m7w",
+      "1783413788330",
+      "1783414099645"
+    ],
+    "Timestamp": "2026-07-07T08:48:30.829Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "what did Haran Sinka just send?",
+    "RetrievedDocumentIds": [
+      "1783414278928",
+      "g72wcp",
+      "6xxjwo",
+      "z89o8e",
+      "r54m7w",
+      "1783413788330",
+      "1783414099645",
+      "nbky8v",
+      "ge1cz",
+      "fjin9",
+      "t3ysv3",
+      "2t425m",
+      "f49qkv",
+      "gvoqtp",
+      "yjnnk",
+      "guzte",
+      "gtcxh",
+      "l4b04b"
+    ],
+    "Timestamp": "2026-07-07T08:51:33.243Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "what did Surya Prabhakar Ganapathy Kannan. just send?",
+    "RetrievedDocumentIds": [
+      "qqcck",
+      "r54m7w",
+      "z89o8e",
+      "1783414466418",
+      "1783414099645",
+      "1783413788330",
+      "nbky8v",
+      "ge1cz",
+      "6xxjwo",
+      "g72wcp",
+      "1783414278928",
+      "fjin9",
+      "vm8zyi",
+      "t3ysv3",
+      "28vox",
+      "guzte",
+      "gtcxh",
+      "2t425m",
+      "gvoqtp",
+      "f49qkv"
+    ],
+    "Timestamp": "2026-07-07T08:54:36.410Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "what did haran sinka and sreehari palani send?",
+    "RetrievedDocumentIds": [
+      "1783414815431",
+      "961rwh",
+      "1783414278928",
+      "g72wcp",
+      "6xxjwo",
+      "z89o8e",
+      "r54m7w",
+      "1783414099645",
+      "1783413788330",
+      "qqcck",
+      "1783414466418",
+      "nbky8v",
+      "k1vmf",
+      "ge1cz",
+      "vm8zyi",
+      "fjin9",
+      "280jju",
+      "pjxvyp",
+      "2t425m",
+      "guzte"
+    ],
+    "Timestamp": "2026-07-07T09:00:24.908Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "when is the meeting?",
+    "RetrievedDocumentIds": [
+      "u5ri89",
+      "1783415433912",
+      "cedq2h",
+      "l4b04b",
+      "pjxvyp",
+      "2t425m",
+      "fpa8w",
+      "gvoqtp",
+      "gtcxh",
+      "yjnnk",
+      "f49qkv",
+      "g72wcp",
+      "6xxjwo",
+      "guzte",
+      "nbky8v",
+      "z89o8e",
+      "r54m7w",
+      "k1vmf",
+      "1783414278928",
+      "28vox"
+    ],
+    "Timestamp": "2026-07-07T09:10:43.877Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "Can you list all the different days that were suggested for our meeting?",
+    "RetrievedDocumentIds": [
+      "1783416912643",
+      "kcb5hl",
+      "u5ri89",
+      "cedq2h",
+      "74i7ia",
+      "1783415433912",
+      "l4b04b",
+      "2t425m",
+      "gvoqtp",
+      "yjnnk",
+      "k1vmf",
+      "r54m7w",
+      "z89o8e",
+      "f49qkv",
+      "g72wcp",
+      "6xxjwo",
+      "fpa8w",
+      "nbky8v",
+      "ge1cz",
+      "guzte"
+    ],
+    "Timestamp": "2026-07-07T09:35:23.347Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "Who suggested that we schedule the meeting for Saturday?",
+    "RetrievedDocumentIds": [
+      "1783416962920",
+      "2ulgwm",
+      "u5ri89",
+      "1783416912643",
+      "kcb5hl",
+      "taqlfx",
+      "74i7ia",
+      "cedq2h",
+      "1783415433912",
+      "l4b04b",
+      "fpa8w",
+      "2t425m",
+      "k1vmf",
+      "vm8zyi",
+      "f49qkv",
+      "gvoqtp",
+      "guzte",
+      "yjnnk",
+      "961rwh",
+      "1783414815431"
+    ],
+    "Timestamp": "2026-07-07T09:36:09.836Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "What did Surya say about the NestAI team?",
+    "RetrievedDocumentIds": [
+      "1783416999817",
+      "nedd1w",
+      "1783414099645",
+      "1783413788330",
+      "nbky8v",
+      "r54m7w",
+      "z89o8e",
+      "1783414466418",
+      "qqcck",
+      "961rwh",
+      "1783414815431",
+      "1783414278928",
+      "g72wcp",
+      "6xxjwo",
+      "ge1cz",
+      "fpa8w",
+      "2ulgwm",
+      "1783416962920",
+      "k1vmf",
+      "cedq2h"
+    ],
+    "Timestamp": "2026-07-07T09:36:47.014Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Subiksha@techxle.com",
+    "Question": "what did surya say?",
+    "RetrievedDocumentIds": [
+      "1783417048168",
+      "0zm8d",
+      "z89o8e",
+      "r54m7w",
+      "uhs4i2m",
+      "1783414466418",
+      "1783416999817",
+      "nedd1w",
+      "qqcck",
+      "1783414099645",
+      "1783413788330",
+      "nbky8v",
+      "ge1cz",
+      "k1vmf",
+      "961rwh",
+      "1783414815431",
+      "g72wcp",
+      "6xxjwo",
+      "1783414278928",
+      "280jju"
+    ],
+    "Timestamp": "2026-07-07T09:37:36.425Z",
+    "AppID": "NestAIMeetingBot"
+  },
+  {
+    "UserEmail": "Surya.P@techxle.com",
+    "Question": "who is subiksha",
+    "RetrievedDocumentIds": [
+      "c4v82",
+      "1783417474527",
+      "280jju",
+      "uhs4i2m",
+      "fjin9",
+      "1783414466418",
+      "fpa8w",
+      "z89o8e",
+      "r54m7w",
+      "pcjvts",
+      "qqcck",
+      "0zm8d",
+      "1783417048168",
+      "1783414099645",
+      "1783413788330",
+      "k1vmf",
+      "nbky8v",
+      "nedd1w",
+      "1783416999817",
+      "961rwh"
+    ],
+    "Timestamp": "2026-07-07T09:44:43.409Z",
+    "AppID": "NestAIMeetingBot"
+  }
+]
